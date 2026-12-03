@@ -21,6 +21,7 @@ Contributions welcome. Criteria: the core processing must run client-side (WASM,
 - [PDF.js](https://mozilla.github.io/pdf.js/) — Mozilla's PDF renderer, the reference client-side implementation.
 - [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) — self-hostable PDF toolbox (local when you run it yourself).
 - [ExifStudio PDF Metadata](https://www.exifstudio.online/pdf-metadata) — inspect, edit, and strip PDF Info dictionaries in the browser.
+- [Billsmith](https://billsmith.app/) — invoice, estimate and receipt maker that builds the PDF or Word file on your device; what you type stays in the browser, no account.
 
 ## Developer & Data
 
