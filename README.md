@@ -27,6 +27,7 @@ Contributions welcome. Criteria: the core processing must run client-side (WASM,
 - [JSON Crack](https://jsoncrack.com) — JSON → graph visualization, client-side.
 - [Regex101](https://regex101.com) — regex tester (client-side matching; server saves optional).
 - [Transform](https://transform.tools) — convert between JSON, CSV, YAML, XML, TypeScript, etc.
+- [Saved CSV mapping preflight](https://kit.chcbz.net/tools/csv-saved-mapping-header-review/) — check saved CSV import mappings for missing or ambiguous source headings and removed destination fields; input stays in the browser.
 - [CyberChef](https://gchq.github.io/CyberChef/) — GCHQ's encoding/encryption Swiss army knife, fully local.
 - [UUID Generator](https://www.uuidgenerator.net) — bulk UUIDs (client-side generation).
 
