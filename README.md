@@ -15,6 +15,7 @@ Contributions welcome. Criteria: the core processing must run client-side (WASM,
 - [Remove.bg](https://www.remove.bg) — background removal (note: uploads to server; listed for contrast, not client-side).
 - [SVGOMG](https://jakearchibald.github.io/svgomg/) — SVGO optimizer UI, runs locally.
 - [Favicon Generator](https://realfavicongenerator.net) — favicon package generation (server-assisted; check before sensitive use).
+- [LogoMatic](https://logomatic.app/) — add a logo or watermark to a batch of photos, pad to square, resize for Etsy/Amazon/eBay/Shopify, convert HEIC to JPG, and strip EXIF/GPS, all locally via Canvas and WebAssembly.
 
 ## Documents & PDF
 
