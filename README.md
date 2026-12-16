@@ -12,6 +12,7 @@ Contributions welcome. Criteria: the core processing must run client-side (WASM,
 - [ExifStudio DPI & Format Tools](https://www.exifstudio.online/dpi-converter) — adjust print DPI tags and convert [HEIC to JPG](https://www.exifstudio.online/heic-to-jpg) client-side ([About ExifStudio](https://www.exifstudio.online/about)).
 - [Squoosh](https://squoosh.app) — image compression with side-by-side codec comparison (MozJPEG, WebP, AVIF, OxiPNG).
 - [Photopea](https://www.photopea.com) — full raster editor (PSD, XD, Sketch, XCF), layers, masks, filters.
+- [PixelArtHive](https://pixelarthive.com/) — turn local images into pixel art with grid and palette controls, then export PNGs in the browser.
 - [Remove.bg](https://www.remove.bg) — background removal (note: uploads to server; listed for contrast, not client-side).
 - [SVGOMG](https://jakearchibald.github.io/svgomg/) — SVGO optimizer UI, runs locally.
 - [Favicon Generator](https://realfavicongenerator.net) — favicon package generation (server-assisted; check before sensitive use).
