@@ -15,6 +15,7 @@ Contributions welcome. Criteria: the core processing must run client-side (WASM,
 - [Remove.bg](https://www.remove.bg) — background removal (note: uploads to server; listed for contrast, not client-side).
 - [SVGOMG](https://jakearchibald.github.io/svgomg/) — SVGO optimizer UI, runs locally.
 - [Favicon Generator](https://realfavicongenerator.net) — favicon package generation (server-assisted; check before sensitive use).
+- [SnapShrink](https://snapshrink-tools.pages.dev) — browser-only image toolkit: compress, convert, resize, crop (3:2, 4:5) and pad without cropping, 300/600 DPI passport photos and print sheets, EXIF/GPS removed on every re-encode; batch up to 60.
 
 ## Documents & PDF
 
