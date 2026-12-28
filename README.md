@@ -29,6 +29,7 @@ Contributions welcome. Criteria: the core processing must run client-side (WASM,
 - [Transform](https://transform.tools) — convert between JSON, CSV, YAML, XML, TypeScript, etc.
 - [CyberChef](https://gchq.github.io/CyberChef/) — GCHQ's encoding/encryption Swiss army knife, fully local.
 - [UUID Generator](https://www.uuidgenerator.net) — bulk UUIDs (client-side generation).
+- [Data Reconciliation Checker](https://metricoak.com/tools/data-reconciliation-checker) — compare two CSV or JSON exports by key for missing rows, changed values, and formatting-only differences.
 
 ## Audio & Video
 
